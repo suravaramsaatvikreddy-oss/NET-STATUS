@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Net Status</string>
+    <string name="offline">OFFLINE</string>
+    <string name="add_widget">Add Widget to Home Screen</string>
+    <string name="disable_battery">Disable Battery Optimization</string>
+    <string name="widget_description">Shows whether you are on Wi-Fi, Mobile Data or Offline</string>
+    <string name="notif_channel">Network monitor</string>
+    <string name="notif_title">Net Status</string>
+    <string name="notif_text">Monitoring connection</string>
+    <string name="pin_unsupported">Your launcher does not support one-tap widget adding. Long-press the home screen and add the widget manually.</string>
+    <string name="battery_already">Battery optimization is already disabled</string>
+    <string name="battery_failed">Could not open battery settings</string>
+</resources>
